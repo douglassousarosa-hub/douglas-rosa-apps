@@ -1,0 +1,41 @@
+{
+  "name": "Douglas Rosa Apps",
+  "identifier": "br.com.douglasrosa.apps",
+  "subtitle": "Aplicativos independentes por Douglas Rosa",
+  "description": "Catálogo de aplicativos em teste para AltStore Classic.",
+  "iconURL": "https://raw.githubusercontent.com/douglassousarosa-hub/douglas-rosa-apps/main/apps/progressao/icon.png",
+  "tintColor": "#C5F580",
+  "apps": [
+    {
+      "name": "Progressão",
+      "bundleIdentifier": "br.com.progressao.treino",
+      "developerName": "Douglas Rosa",
+      "subtitle": "Seu treino. Sua evolução.",
+      "localizedDescription": "Diário de musculação e cárdio com fichas personalizáveis, histórico, calendário, gráficos de evolução, alertas de estagnação, conquistas e backups locais. Criado por Douglas Rosa. Versão beta para testes no iPhone.",
+      "iconURL": "https://raw.githubusercontent.com/douglassousarosa-hub/douglas-rosa-apps/main/apps/progressao/icon.png",
+      "tintColor": "#C5F580",
+      "versions": [
+        {
+          "version": "3.3.0",
+          "buildVersion": "330",
+          "marketingVersion": "3.3 beta — iOS",
+          "date": "2026-12-17",
+          "localizedDescription": "Primeira versão beta para iPhone, baseada no Progressão 3.3 para Android. Dados locais e backups JSON. Ainda requer teste em aparelho real.",
+          "downloadURL": "https://raw.githubusercontent.com/douglassousarosa-hub/douglas-rosa-apps/main/apps/progressao/Progressao-3.3.0.ipa",
+          "size": 626867,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.3.0",
+      "versionDate": "2026-12-17",
+      "versionDescription": "Primeira versão beta para iPhone, baseada no Progressão 3.3 para Android. Dados locais e backups JSON. Ainda requer teste em aparelho real.",
+      "downloadURL": "https://raw.githubusercontent.com/douglassousarosa-hub/douglas-rosa-apps/main/apps/progressao/Progressao-3.3.0.ipa",
+      "size": 626867
+    }
+  ],
+  "news": []
+}
